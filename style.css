@@ -331,3 +331,28 @@ html{
 ::-webkit-scrollbar-thumb:hover{
     background:#ffa726;
 }
+.hero{
+    position:relative;
+    overflow:hidden;
+    text-align:center;
+    padding:120px 20px;
+}
+
+.tamil-watermark{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    font-size:280px;
+    font-weight:900;
+    color:rgba(255,255,255,0.04);
+    pointer-events:none;
+    user-select:none;
+    white-space:nowrap;
+    z-index:1;
+}
+
+.hero-text{
+    position:relative;
+    z-index:2;
+}
