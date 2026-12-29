@@ -460,3 +460,39 @@ html{
 .gallery-grid img:hover{
     transform:scale(1.05);
 }
+
+.clients{
+padding:80px 8%;
+background:#f5f7fa;
+text-align:center;
+}
+
+.clients h2{
+color:#2563EB;
+margin-bottom:40px;
+}
+
+.client-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:30px;
+align-items:center;
+}
+
+.client-card{
+background:#fff;
+padding:30px;
+border-radius:15px;
+box-shadow:0 10px 20px rgba(0,0,0,.08);
+transition:.3s;
+}
+
+.client-card:hover{
+transform:translateY(-8px);
+}
+
+.client-card img{
+width:160px;
+height:80px;
+object-fit:contain;
+}
