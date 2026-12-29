@@ -283,22 +283,46 @@ footer{
     }
 
 .navbar{
+    position:sticky;
+    top:0;
+    width:100%;
     display:flex;
     justify-content:space-between;
     align-items:center;
+    padding:18px 8%;
+    background:rgba(31,41,55,0.96);
+    backdrop-filter:blur(12px);
+    box-shadow:0 4px 20px rgba(0,0,0,.18);
+    z-index:1000;
+}
+
+.logo a{
+    color:#fff;
+    text-decoration:none;
+    font-size:28px;
+    font-weight:700;
+    letter-spacing:1px;
 }
 
 .nav-links{
     display:flex;
     list-style:none;
-    gap:25px;
-    margin:0;
-    padding:0;
+    gap:30px;
 }
 
 .nav-links li a{
+    color:#fff;
     text-decoration:none;
-    color:white;
+    font-size:17px;
+    font-weight:600;
+    padding:10px 16px;
+    border-radius:8px;
+    transition:.3s;
+}
+
+.nav-links li a:hover{
+    background:#2563EB;
+    color:#fff;
 }
 .hero{
     padding:100px 20px;
