@@ -208,3 +208,126 @@ footer{
     border-color:#ff9800;
     box-shadow:0 0 20px rgba(255,152,0,.4);
 }
+/* ===== CONTACT ===== */
+
+#contact{
+    padding:80px 10%;
+    background:#181818;
+    text-align:center;
+}
+
+#contact h2{
+    color:#ff9800;
+    font-size:38px;
+    margin-bottom:30px;
+}
+
+#contact p{
+    color:#ddd;
+    font-size:18px;
+    margin:12px 0;
+}
+
+#contact .btn{
+    display:inline-block;
+    margin-top:25px;
+    background:#25D366;
+    color:#fff;
+    padding:14px 28px;
+    text-decoration:none;
+    border-radius:8px;
+    font-weight:600;
+    transition:.3s;
+}
+
+#contact .btn:hover{
+    background:#1faa52;
+}
+
+/* ===== FOOTER ===== */
+
+footer{
+    background:#000;
+    color:#aaa;
+    text-align:center;
+    padding:25px;
+    border-top:1px solid #333;
+}
+
+/* ===== RESPONSIVE ===== */
+
+@media(max-width:768px){
+
+header{
+    flex-direction:column;
+    padding:20px;
+}
+
+nav{
+    margin-top:15px;
+}
+
+nav a{
+    display:block;
+    margin:12px 0;
+}
+
+.hero{
+    padding:100px 20px;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:34px;
+}
+
+.hero p{
+    font-size:17px;
+}
+
+#about,
+#services,
+#machines,
+#gallery,
+#contact{
+    padding:60px 25px;
+}
+
+h2{
+    font-size:30px;
+}
+
+.gallery{
+    grid-template-columns:1fr;
+}
+
+.cards{
+    grid-template-columns:1fr;
+}
+
+}
+
+/* ===== SMOOTH SCROLL ===== */
+
+html{
+    scroll-behavior:smooth;
+}
+
+/* ===== SCROLLBAR ===== */
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#111;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#ff9800;
+    border-radius:20px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background:#ffa726;
+}
