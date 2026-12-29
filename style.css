@@ -281,49 +281,60 @@ footer{
         justify-content:center;
         gap:12px;
     }
+/* ===== PREMIUM NAVBAR ===== */
 
 .navbar{
     position:sticky;
     top:0;
     width:100%;
+    background:#1F2937;
     display:flex;
     justify-content:space-between;
     align-items:center;
-    padding:18px 8%;
-    background:rgba(31,41,55,0.96);
-    backdrop-filter:blur(12px);
-    box-shadow:0 4px 20px rgba(0,0,0,.18);
+    padding:24px 8%;
+    box-shadow:0 6px 20px rgba(0,0,0,0.20);
     z-index:1000;
 }
 
 .logo a{
     color:#fff;
     text-decoration:none;
-    font-size:28px;
-    font-weight:700;
+    font-size:34px;
+    font-weight:800;
     letter-spacing:1px;
 }
 
 .nav-links{
     display:flex;
     list-style:none;
-    gap:30px;
+    gap:35px;
+    margin:0;
+    padding:0;
+}
+
+.nav-links li{
+    list-style:none;
 }
 
 .nav-links li a{
     color:#fff;
     text-decoration:none;
-    font-size:17px;
+    font-size:20px;
     font-weight:600;
-    padding:10px 16px;
+    padding:12px 18px;
     border-radius:8px;
-    transition:.3s;
+    transition:all .3s ease;
 }
 
 .nav-links li a:hover{
     background:#2563EB;
-    color:#fff;
+    transform:translateY(-2px);
 }
+
+.nav-links li a.active{
+    background:#2563EB;
+}
+
 .hero{
     padding:100px 20px;
     text-align:center;
