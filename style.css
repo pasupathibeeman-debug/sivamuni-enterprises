@@ -1,3 +1,4 @@
+
 /* Reset */
 *{
     margin:0;
@@ -31,6 +32,70 @@ h1,h2,h3{
     color:#2563EB;
 }
 
+#introduction{
+    padding:90px 8%;
+    background:#F9FAFB;
+}
+
+#introduction h2{
+    text-align:center;
+    font-size:42px;
+    color:#2563EB;
+    margin-bottom:30px;
+}
+
+.factory-image{
+    max-width:1100px;
+    margin:0 auto 40px;
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:0 12px 30px rgba(0,0,0,.18);
+}
+
+.factory-image img{
+    width:100%;
+    height:500px;
+    object-fit:cover;
+    display:block;
+    transition:.4s;
+}
+
+.factory-image img:hover{
+    transform:scale(1.04);
+}
+
+#introduction p{
+    max-width:1100px;
+    margin:20px auto;
+    font-size:18px;
+    line-height:1.9;
+    color:#444;
+    text-align:justify;
+}
+
+.founder-card{
+    max-width:700px;
+    margin:60px auto 0;
+    background:#fff;
+    padding:35px;
+    border-radius:16px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,.10);
+}
+
+.founder-card h2{
+    color:#2563EB;
+    margin:10px 0;
+}
+
+.founder-card h3{
+    color:#555;
+}
+
+.founder-card h4{
+    color:#777;
+    margin-bottom:20px;
+}
 /* SECTIONS */
 
 section{
