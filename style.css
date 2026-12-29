@@ -374,3 +374,61 @@ html{
     position:relative;
     z-index:2;
 }
+.projects{
+    padding:80px 8%;
+}
+
+.projects h2{
+    text-align:center;
+    margin-bottom:40px;
+    color:#2563EB;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:#fff;
+    border-radius:16px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card h3{
+    padding:20px 20px 10px;
+    color:#2563EB;
+}
+
+.card p{
+    padding:0 20px 20px;
+    color:#555;
+    line-height:1.6;
+}
+
+.card .btn{
+    display:inline-block;
+    margin:0 20px 20px;
+    background:#2563EB;
+    color:#fff;
+    padding:12px 22px;
+    border-radius:8px;
+    text-decoration:none;
+}
+
+.card .btn:hover{
+    background:#1D4ED8;
+}
