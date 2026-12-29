@@ -496,3 +496,10 @@ width:160px;
 height:80px;
 object-fit:contain;
 }
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:25px;
+    margin:0;
+    padding:0;
+}
