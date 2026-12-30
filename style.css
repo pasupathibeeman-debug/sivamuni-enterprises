@@ -466,7 +466,12 @@ footer{
 h2{
     font-size:30px;
 }
-
+.gallary{
+    grid-template-columns:1fr;
+.Cards{
+    grid-template-columns:1fr;
+} 
+} 
 
 /* ===== SMOOTH SCROLL ===== */
 
