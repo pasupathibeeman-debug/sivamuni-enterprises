@@ -386,27 +386,15 @@ footer{
         flex-direction:row;
         flex-wrap:wrap;
         justify-content:center;
-        gap:12px;
+        gap:10px;
     }
 .gallery-grid img{
     height:230px;
 }
 
-}   /* <-- @media close */
-
-/* ===== MOBILE MENU ===== */
-
-.menu-toggle{
-    display:none;
-    font-size:30px;
-    color:#fff;
-    cursor:pointer;
-}
-
-@media (max-width:768px){
-
+}  
 .navbar{
-    padding:12px 20px;
+    padding:10px 20px;
     display:flex;
     justify-content:space-between;
     align-items:center;
@@ -416,9 +404,6 @@ footer{
     font-size:20px;
 }
 
-.menu-toggle{
-    display:block;
-}
 
 .nav-links{
     display:none;
