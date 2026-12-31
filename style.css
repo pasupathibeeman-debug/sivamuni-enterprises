@@ -82,9 +82,10 @@ a{
 
 .hero{
     position:relative;
+    overflow:hidden;
     padding:120px 20px;
     text-align:center;
-    background:#F9FAFB;
+  background:linear-gradient(rgba(31,41,55, .75), rgba(31,41,55,.75)),
 }
 
 .hero-text{
