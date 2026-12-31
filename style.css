@@ -85,7 +85,7 @@ a{
     overflow:hidden;
     padding:120px 20px;
     text-align:center;
-  background:linear-gradient(rgba(31,41,55, .75), rgba(31,41,55,.75)),
+    background:#EAF6FF;
 }
 
 .hero-text{
@@ -117,7 +117,7 @@ a{
     user-select:none;
     z-index:1;
 }
-}
+
 
 /* =====================================
    INTRODUCTION
